@@ -15,4 +15,4 @@ The course video can be found on Youtube by Google Deepmind, link: https://youtu
 
 | Lecture | Topic | Notes |
 |:-------:|-------|:-----:|
-| 03 | DP Simulation: Policy Evaluation and Policy Iteration | [Jupyter Notebook](Codes/Lec2_GridWorldPolicyIteration.ipynb),[Jupyter Notebook](Codes/Lec2_GridWorldValueIteration.ipynb)|
+| 03 | DP Simulation: Policy Iteration and Value Iteration | [Policy Iteration](Codes/Lec2_GridWorldPolicyIteration.ipynb),[Value Iteration](Codes/Lec2_GridWorldValueIteration.ipynb)|
