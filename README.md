@@ -10,6 +10,7 @@ The course video can be found on Youtube by Google Deepmind, link: https://youtu
 |:-------:|-------|:-----:|
 | 01 & 02 | Intro to RL and MDP Basis | [PDF](Notes/1.Modeling.pdf) |
 | 03 | Planning by Dynamic Programming | [PDF](Notes/2.DP.pdf) |
+| 04 | Model-Free Prediction | [PDF](Notes/3.Model-Free%20Prediction.pdf) |
 
 ## Code Notes
 
